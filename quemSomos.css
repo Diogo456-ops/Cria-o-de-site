@@ -1,0 +1,322 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+background-color: #fff;
+}
+
+.logo{
+margin-left: 0;
+display: flex;
+height: 90px;
+}
+
+
+
+.header{
+height: 8vh;
+display: flex;
+justify-content: space-between;
+align-items: center;
+background: rgba(4, 1, 56, 1);
+}
+
+.psn{
+height: 100vh;
+width: 100%;
+background-repeat: no-repeat;
+position: absolute;
+}
+
+.head{
+display: flex;
+width: 60%;
+justify-content: space-evenly;
+color: white;
+font: 500 12px / 80px "Poppins", sans-serif;
+text-transform: uppercase;
+color: #fff;
+padding: 0px;
+}
+
+svg{
+width: 2%;
+height: 2%;
+}
+
+.div0{
+color: #fff;
+margin-left: 8%;
+position: absolute;
+}
+
+.div1
+{
+color: #fff;
+text-decoration: none;
+}
+
+.div2{
+color: #fff;
+text-decoration: none;
+}
+
+.div3{
+color: #fff;
+text-decoration: none;
+}
+
+.div4{
+color: rgba(111, 255, 0, 1);
+text-decoration: none;
+}
+
+
+
+.div1:hover{
+color: rgba(111, 255, 0, 1);
+transition: 0.3s;
+}
+
+.div3:hover{
+color: rgba(111, 255, 0, 1);
+transition: 0.3s;
+}
+
+.div2:hover{
+color: rgba(111, 255, 0, 1);
+transition: 0.3s;
+}
+
+.DF{
+height: 100px;
+margin-left: 3%;
+}
+
+.container {
+width: 90%;
+max-width: 1200px;
+margin: auto;
+}
+
+
+.logo {
+font-size: 1.6em;
+font-weight: bold;
+}
+
+nav {
+display: flex;
+align-items: center;
+gap: 20px;
+}
+
+header .container {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+font-weight: bold;
+}
+
+nav a.active {
+color: limegreen;
+}
+
+.search-icon {
+font-size: 1.2em;
+}
+
+
+main {
+padding: 40px 20px;
+}
+
+.quem-somos {
+max-width: 850px;    
+margin: auto;
+color: black;
+}
+
+.quem-somos h1 {
+text-align: center;
+font-size: 3.5em;
+margin-bottom: 30px;
+}
+
+.quem-somos p {
+margin-bottom: 20px;
+font-size: 1.4em;
+}
+
+/* Footer */
+footer {
+background-color: #0a0a2a;
+color: white;
+padding: 110px 20px 20px;
+position: absolute;
+width: 100%;
+margin-top: 15vh;
+}
+
+.footer-section {
+margin-bottom: 20px;
+width: 100%;
+max-width: 300px;
+}
+
+footer .container {
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+}
+
+footer a {
+color: #9bd;
+text-decoration: none;
+}
+
+footer a:hover {
+text-decoration: underline;
+}
+
+.footer-copy {
+text-align: center;
+margin-top: 30px;
+font-size: 0.9em;
+color: #aaa;
+}
+
+.GAME{
+margin-left: -15%;
+}
+
+.além{
+margin-left: -15%;
+}
+
+ul, li {
+list-style: none;
+}
+
+.drop-list { position: relative;
+}
+
+.dropdown { position: absolute;
+width: 280%;
+list-style: none;
+padding: 0;
+opacity: 0;
+top: 50px;
+display: flex;
+flex-direction: column;
+height: 50px;
+margin-top: 25px;
+justify-content: space-between;
+z-index: -10;
+transition: 1s;
+padding: 5px 0;
+}
+
+.dropdown li, .dropdown-click li { background-color: rgba(4, 1, 56, 1);
+text-decoration: none;
+padding: 5px 10px;
+margin: 0;
+}
+
+.drop-list:hover>.dropdown { opacity: 1;
+z-index: 10;
+top: 20px;
+text-decoration: none;
+}
+
+.play4{
+text-decoration: none;
+color: #fff;
+}
+
+.play5{
+text-decoration: none;
+color: #fff;
+}
+
+.acess{
+text-decoration: none;
+color: #fff;
+}
+
+.acesPS5{
+text-decoration: none;
+color: #fff;
+}
+
+.acesPS4{
+text-decoration: none;
+color: #fff;
+}
+
+.consoles{
+text-decoration: none;
+color: rgba(111, 255, 0, 1);
+}
+
+.acesPS5:hover{
+color: rgba(111, 255, 0, 1);
+transition: 0.8s;
+}
+
+.play4:hover{
+color: rgba(111, 255, 0, 1);
+transition: 0.8s;
+}
+
+.play5:hover{
+color: rgba(111, 255, 0, 1);
+transition: 0.8s;
+}
+
+.consoles:hover{
+color: rgba(111, 255, 0, 1);
+transition: 0.8s;
+}
+
+.drop-list2 { position: relative;
+}
+
+.dropdown2 { position: absolute;
+width: 140%;
+list-style: none;
+padding: 0;
+opacity: 0;
+top: 50px;
+display: flex;
+flex-direction: column;
+height: 10px;
+margin-top: -15px;
+justify-content: space-between;
+z-index: -10;
+transition: 1s;
+padding: 5px 0;
+margin-left: 85%;
+}
+
+.dropdown2 li, .dropdown-click2 li { background-color: rgba(4, 1, 56, 1);
+text-decoration: none;
+padding: 5px 10px;
+margin: 0;
+height: 75px;
+}
+
+.drop-list2:hover>.dropdown2 { opacity: 1;
+z-index: 10;
+top: 40px;
+text-decoration: none;
+
+}

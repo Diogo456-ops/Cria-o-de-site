@@ -1,0 +1,418 @@
+*{
+margin: 0;
+padding: 0;
+}
+
+body{
+background-color: rgba(4, 1, 56, 1);
+}
+
+.logo{
+margin-left: 0;
+display: flex;
+height: 90px;
+}
+
+
+
+.header{
+height: 8vh;
+display: flex;
+justify-content: space-between;
+align-items: center;
+background: rgba(4, 1, 56, 1);
+}
+
+.psn{
+height: 100vh;
+width: 100%;
+background-repeat: no-repeat;
+position: absolute;
+}
+
+.head{
+display: flex;
+width: 60%;
+justify-content: space-evenly;
+color: white;
+font: 500 12px / 80px "Poppins", sans-serif;
+text-transform: uppercase;
+color: #fff;
+padding: 0px;
+}
+
+.back{
+background-image: url(home-banner.jpg);
+height: 92%; 
+background-repeat: no-repeat
+}
+
+svg{
+width: 2%;
+height: 2%;
+margin-top: 2.7vh;
+}
+
+.div0{
+color: #fff;
+margin-left: 8%;
+position: absolute;
+}
+
+.div1
+{
+color: #fff;
+text-decoration: none;
+}
+
+.div2{
+color: rgba(111, 255, 0, 1);
+text-decoration: none;
+}
+
+.div3{
+color: #fff;
+text-decoration: none;
+}
+
+.div4{
+color: #fff;
+text-decoration: none;
+}
+
+
+
+.div1:hover{
+color: rgba(111, 255, 0, 1);
+transition: 0.3s;
+}
+
+.div3:hover{
+color: rgba(111, 255, 0, 1);
+transition: 0.3s;
+}
+
+.div4:hover{
+color: rgba(111, 255, 0, 1);
+transition: 0.3s;
+}
+
+.DF{
+height: 100px;
+margin-left: 3%;
+}
+
+.jogos{
+position: absolute;
+width: 407px;
+height: 101px;
+font-family: 'Inter';
+font-style: normal;
+font-weight: 100;
+font-size: 30px;
+line-height: 34px;
+color: #FFFFFF;
+margin-top: 5vh;
+margin-left: 7%;
+}
+
+.venda{
+position: absolute;
+width: 304px;
+height: 466px;
+background: #FFFFFF;
+border-radius: 10px;
+margin-top: 30vh;
+margin-left: 7%;
+}
+
+.venda1{
+position: absolute;
+width: 304px;
+height: 466px;
+background: #FFFFFF;
+border-radius: 10px;
+margin-top: 30vh;
+margin-left: 29%;
+}
+
+.venda2{
+position: absolute;
+width: 304px;
+height: 466px;
+background: #FFFFFF;
+border-radius: 10px;
+margin-top: -21.6vh;
+margin-left: 140%;
+}
+
+.venda3{
+position: absolute;
+width: 304px;
+height: 466px;
+background: #FFFFFF;
+border-radius: 10px;
+margin-top: -21.6vh;
+margin-left: 140%;
+}
+
+.FC25{
+margin-left: 23%;
+}
+
+.PS5{
+position: absolute;
+width: 216px;
+height: 20px;
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 15px;
+color: #000000;
+margin-left: 13%;
+margin-top: 5%;
+}
+
+.preços{
+position: absolute;
+width: 104px;
+height: 24px;
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+color: #000000;
+margin-top: 7vh;
+margin-left: 13%;
+}
+
+.àvista{
+position: absolute;
+width: 155px;
+height: 52px;
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+color: #424242;
+margin-top: 10vh;
+margin-left: 13%;
+}
+
+.comprar{
+position: absolute;
+width: 148px;
+height: 53px;
+background: #050050;
+margin-top: 16vh;
+margin-left: 26%;
+}
+
+.comprar1{
+position: absolute;
+width: 76px;
+height: 20px;
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 19px;
+line-height: 15px;
+color: #FFFFFF;
+margin-top: 2vh;
+margin-left: 18%;
+text-decoration: none;
+}
+
+.comprar1:hover
+{
+color: rgba(111, 255, 0, 1);
+transition: 1s;
+}
+
+.retangulo{
+position: absolute;
+width: 794px;
+height: 48px;
+background: #FFFFFF;
+border-radius: 10px;
+margin-left: -292%;
+margin-top: 35vh;
+}
+
+.erro{
+position: absolute;
+width: 795px;
+height: 34px;
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 18px;
+color: #000000;
+margin-top: 1.4vh;
+margin-left: 2%;
+}
+
+footer {
+background-color: #0a0a2a;
+color: white;
+padding: 40px 20px 20px;
+position: absolute;
+margin-top: 100vh;
+width: 97.9%;
+}
+
+.footer-section {
+margin-bottom: 20px;
+width: 100%;
+max-width: 300px;
+}
+
+footer .container {
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+}
+
+footer a {
+color: #9bd;
+text-decoration: none;
+}
+
+footer a:hover {
+text-decoration: underline;
+}
+
+.footer-copy {
+text-align: center;
+margin-top: 30px;
+font-size: 0.9em;
+color: #aaa;
+}
+
+ul, li {
+list-style: none;
+}
+
+.drop-list { position: relative;
+}
+
+.dropdown { position: absolute;
+width: 280%;
+list-style: none;
+padding: 0;
+opacity: 0;
+top: 50px;
+display: flex;
+flex-direction: column;
+height: 50px;
+margin-top: 25px;
+justify-content: space-between;
+z-index: -10;
+transition: 1s;
+padding: 5px 0;
+}
+
+.dropdown li, .dropdown-click li { background-color: rgba(4, 1, 56, 1);
+text-decoration: none;
+padding: 5px 10px;
+margin: 0;
+}
+
+.drop-list:hover>.dropdown { opacity: 1;
+z-index: 10;
+top: 20px;
+text-decoration: none;
+}
+
+.play4{
+text-decoration: none;
+color: rgba(111, 255, 0, 1);
+}
+
+.play5{
+text-decoration: none;
+color: #fff;
+}
+
+.acesPS4:hover{
+color: rgba(111, 255, 0, 1);
+transition: 0.8s;
+}
+
+.acess{
+text-decoration: none;
+color: #fff;
+}
+
+.acesPS5{
+text-decoration: none;
+color: #fff;
+}
+
+.acesPS4{
+text-decoration: none;
+color: #fff;
+}
+
+.consoles{
+text-decoration: none;
+color: #fff;
+}
+
+.acesPS5:hover{
+color: rgba(111, 255, 0, 1);
+transition: 0.8s;
+}
+
+.play4:hover{
+color: rgba(111, 255, 0, 1);
+transition: 0.8s;
+}
+
+.play5:hover{
+color: rgba(111, 255, 0, 1);
+transition: 0.8s;
+}
+
+.consoles:hover{
+color: rgba(111, 255, 0, 1);
+transition: 0.8s;
+}
+
+.drop-list2 { position: relative;
+}
+
+.dropdown2 { position: absolute;
+width: 140%;
+list-style: none;
+padding: 0;
+opacity: 0;
+top: 50px;
+display: flex;
+flex-direction: column;
+height: 10px;
+margin-top: -15px;
+justify-content: space-between;
+z-index: -10;
+transition: 1s;
+padding: 5px 0;
+margin-left: 85%;
+}
+
+.dropdown2 li, .dropdown-click2 li { background-color: rgba(4, 1, 56, 1);
+text-decoration: none;
+padding: 5px 10px;
+margin: 0;
+height: 75px;
+}
+
+.drop-list2:hover>.dropdown2 { opacity: 1;
+z-index: 10;
+top: 20px;
+text-decoration: none;
+
+}
